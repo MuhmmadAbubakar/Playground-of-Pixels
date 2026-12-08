@@ -2,7 +2,7 @@
 
 Official-style website for Playground of Pixels, an indie game studio by Abubakar Mughal.
 
-Small games. Big worlds. First game: [Chessy](https://abmu2713.itch.io/chessy).
+Small games. Big worlds. Early experiments include Chessy; the focus is the studio and its upcoming pixel worlds.
 
 ## Included
 
