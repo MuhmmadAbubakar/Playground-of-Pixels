@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Playground of Pixels</title>
+  <meta name="description" content="Playground of Pixels is an indie game studio building small games and playful worlds. First game: Chessy." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Playground of Pixels home">PLAYGROUND<span>PIXELS</span></a>
+    <nav aria-label="Sections">
+      <a href="#games">Games</a>
+      <a href="#worlds">Worlds</a>
+      <a href="#motion">Motion</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="nav-cta" href="https://abmu2713.itch.io/chessy" target="_blank" rel="noreferrer">Play Chessy</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Indie game studio · est. 2026</p>
+        <h1><span class="line">Small</span><span class="line outline">games.</span><span class="line">Big worlds<span class="dot">.</span></span></h1>
+        <p class="lede">Playground of Pixels builds playful games with pixel heart. Start with Chessy, then explore the worlds and motion experiments coming next.</p>
+        <div class="hero-actions">
+          <a class="button dark" href="https://abmu2713.itch.io/chessy" target="_blank" rel="noreferrer">Play Chessy</a>
+          <a class="button light" href="#games">Explore games</a>
+        </div>
+      </div>
+      <div class="hero-stage">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="shape shape-star">✦</div>
+        <div class="shape shape-pill">Chessy out now</div>
+        <figure class="shape shape-logo"><img src="assets/logo-yellow.png" alt="Playground of Pixels yellow pixel gamepad logo" /></figure>
+        <figure class="shape shape-profile"><img src="assets/profile.png" alt="Playground of Pixels pixel gamepad profile artwork" /></figure>
+        <div class="shape shape-bar"></div>
+      </div>
+    </section>
+
+    <section class="index" aria-label="Demo index">
+      <a href="#games"><span>01</span><strong>Chessy</strong><em>first game, out now</em></a>
+      <a href="#games"><span>02</span><strong>Micro Wild</strong><em>cozy concept world</em></a>
+      <a href="#worlds"><span>03</span><strong>Pixel worlds</strong><em>small places, big feelings</em></a>
+      <a href="#motion"><span>04</span><strong>Motion lab</strong><em>drag, flip, reveal</em></a>
+      <a href="#about"><span>05</span><strong>The studio</strong><em>built by Abubakar</em></a>
+      <a href="#marquee"><span>06</span><strong>No boring games</strong><em>playful by default</em></a>
+    </section>
+
+    <section class="section" id="games">
+      <div class="section-head">
+        <p class="eyebrow">01 / Games</p>
+        <h2>Pick a game.<br />Press start.</h2>
+        <p>Our first release is Chessy. Micro Wild is the cozy concept world we are shaping next, with more tiny pixel places on the way.</p>
+        <div class="toggle" role="group" aria-label="Layout toggle">
+          <button class="is-active" data-layout="grid" type="button">Grid</button>
+          <button data-layout="list" type="button">List</button>
+          <button data-layout="shuffle" type="button">Shuffle</button>
+        </div>
+      </div>
+      <div class="flip-board is-grid" id="flipBoard">
+        <article class="flip-card pink"><span>01 · OUT NOW</span><h3>Chessy</h3><p>Play chess and become chessy.</p></article>
+        <article class="flip-card lime"><span>02 · CONCEPT</span><h3>Micro Wild</h3><p>A tiny explorer, huge rooms, hidden creatures.</p></article>
+        <article class="flip-card blue"><span>03 · NEXT</span><h3>Pixel Worlds</h3><p>Small places with big feelings.</p></article>
+        <article class="flip-card orange"><span>04 · LAB</span><h3>Motion Toys</h3><p>Flip, drag and reveal experiments.</p></article>
+        <article class="flip-card purple"><span>05 · STUDIO</span><h3>Playful First</h3><p>Simple rules, joyful feedback.</p></article>
+        <article class="flip-card cream"><span>06 · SOON</span><h3>More Games</h3><p>New pixels are loading.</p></article>
+      </div>
+    </section>
+
+    <section class="scroll-section" id="worlds">
+      <div class="scroll-pin">
+        <div class="scroll-copy">
+          <p class="eyebrow light">02 / Worlds</p>
+          <h2>Scroll into<br />the playground.</h2>
+          <p>Every world starts as a few pixels and a feeling. Scroll through the ideas behind the studio.</p>
+          <div class="progress"><span id="scrollProgress"></span></div>
+        </div>
+        <div class="scroll-track" id="scrollTrack">
+          <article><small>First game</small><h3>CHESSY</h3><p>A familiar board with a playful twist.</p></article>
+          <article><small>Concept</small><h3>MICRO WILD</h3><p>Rooms become landscapes. Creatures hide everywhere.</p></article>
+          <article><small>Style</small><h3>PIXEL HEART</h3><p>Chunky shapes, bright colour, clear feedback.</p></article>
+          <article><small>Feel</small><h3>JOY FIRST</h3><p>If it is not fun to touch, it is not finished.</p></article>
+          <article><small>Promise</small><h3>NO BORING GAMES</h3><p>Small games. Big worlds. Always playful.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="marquee-section" id="marquee" aria-label="Marquee demo">
+      <div class="marquee"><div class="marquee-track" id="marqueeTrack">
+        <span>Playground of Pixels ✦</span><span>Small games ✦</span><span>Big worlds ✦</span><span>Chessy out now ✦</span>
+        <span>Playground of Pixels ✦</span><span>Small games ✦</span><span>Big worlds ✦</span><span>Chessy out now ✦</span>
+      </div></div>
+      <p>Yellow pixels, black outlines, and games that invite you to press start.</p>
+    </section>
+
+    <section class="section drag-section" id="motion">
+      <div class="section-head">
+        <p class="eyebrow">03 / Motion lab</p>
+        <h2>Drag the pixels.</h2>
+        <p>A tiny motion toy from the studio lab. Drag the strip, throw it, and feel it settle.</p>
+      </div>
+      <div class="drag-viewport" id="dragViewport">
+        <div class="drag-strip" id="dragStrip">
+          <article class="drag-card pink">PIXEL<br />01</article>
+          <article class="drag-card lime">PIXEL<br />02</article>
+          <article class="drag-card blue">PIXEL<br />03</article>
+          <article class="drag-card orange">PIXEL<br />04</article>
+          <article class="drag-card purple">PIXEL<br />05</article>
+          <article class="drag-card cream">PIXEL<br />06</article>
+          <article class="drag-card pink">PIXEL<br />07</article>
+          <article class="drag-card lime">PIXEL<br />08</article>
+        </div>
+      </div>
+      <p class="hint">Drag left or right, then let go.</p>
+    </section>
+
+    <section class="section text-section" id="about">
+      <div class="section-head">
+        <p class="eyebrow">04 / About</p>
+        <h2>Built pixel by pixel.</h2>
+        <p>Playground of Pixels is Abubakar Mughal’s indie game studio. Try the headline toy, then go play Chessy.</p>
+      </div>
+      <div class="text-stage">
+        <p class="text-demo" id="textDemo">Small games. Big worlds.</p>
+      </div>
+      <div class="text-controls" role="group" aria-label="Text animation choices">
+        <button data-text="chars" type="button">Split chars</button>
+        <button data-text="words" type="button">Split words</button>
+        <button data-text="scramble" type="button">Scramble</button>
+        <button data-text="alpha" type="button">Alpha reveal</button>
+        <button data-text="side" type="button">From the side</button>
+        <button data-text="updown" type="button">Up and down</button>
+      </div>
+    </section>
+
+    <section class="banner-section" aria-label="Playground of Pixels banner">
+      <img src="assets/banner.png" alt="Playground of Pixels yellow banner with pixel gamepad" />
+    </section>
+
+    <section class="cta">
+      <p class="eyebrow light">Your turn</p>
+      <h2>Ready to<br />press start?</h2>
+      <p>Chessy is live now. More pixel worlds are on the way.</p>
+      <a class="button lime-button" href="https://abmu2713.itch.io/chessy" target="_blank" rel="noreferrer">Play Chessy</a>
+    </section>
+  </main>
+
+  <footer>
+    <span>Playground of Pixels</span>
+    <span>Indie game studio by Abubakar Mughal. Built with GSAP, ScrollTrigger and Flip.</span>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/Flip.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
