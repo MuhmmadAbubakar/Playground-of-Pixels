@@ -4,6 +4,12 @@ Official-style website for Playground of Pixels, an indie game studio by Abubaka
 
 Small games. Big worlds. Early experiments include Chessy; the focus is the studio and its upcoming pixel worlds.
 
+## Links
+
+- X: https://x.com/Pixelplaygorund
+- itch.io: https://abmu2713.itch.io/chessy
+- Portfolio: https://abubakar-mughal.netlify.app/
+
 ## Included
 
 - Yellow pixel-gamepad logo theme
